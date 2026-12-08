@@ -1,6 +1,6 @@
 context:
   name: dd4hep
-  version: "1-38"
+  version: "1-39"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/AIDASoft/DD4hep/archive/refs/tags/v0${{ version }}.tar.gz
-  sha256: 8a11c42cfd2026faae421260bc3dea9f61c78ebacd1f9ba1b0ca3ff054425ffd
+  sha256: e562136fa95302c88939ee779151ac9f67e85031d7564b8cf16995b0812790ab
   patches:
     - patches/0001-fix-auto-detect-C-standard-from-ROOT-if-not-explicit.patch
     - patches/0002-fix-remove-overly-conservative-Geant4-C-standard-che.patch
@@ -18,7 +18,7 @@ source:
     - patches/0006-fix-define-_LIBCPP_DISABLE_AVAILABILITY-on-macOS.patch
 
 build:
-  number: 1
+  number: 0
   skip:
     - win
     - ppc64le
