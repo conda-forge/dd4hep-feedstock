@@ -3,7 +3,7 @@ context:
   version: "1-39-01"
 
 package:
-  name: ${{ name|lower }}
+  name: dd4hep
   version: ${{ version|replace('-', '.') }}
 
 source:
